@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Jarvis Vehicle Viewer</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="viewer"></div>
+      <video id="gesture-video" autoplay playsinline muted></video>
+
+      <div id="loading-screen" class="visible">
+        <div class="loading-content">
+          <div class="loading-eyebrow">Vehicle Visualization System</div>
+          <h1>Initializing Vehicle Interface</h1>
+          <p id="loading-text">Loading holographic render pipeline...</p>
+          <div class="loading-bar">
+            <div id="loading-progress"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hud">
+        <div class="hud-title">JARVIS Vehicle Control</div>
+        <div class="status-grid">
+          <div class="status-card">
+            <span>Brake</span>
+            <strong id="brake-state">OFF</strong>
+          </div>
+          <div class="status-card">
+            <span>Headlights</span>
+            <strong id="headlight-state">OFF</strong>
+          </div>
+          <div class="status-card">
+            <span>Mode</span>
+            <strong id="mode-state">Normal</strong>
+          </div>
+          <div class="status-card">
+            <span>Showcase</span>
+            <strong id="showcase-state">IDLE</strong>
+          </div>
+          <div class="status-card">
+            <span>Gesture Control</span>
+            <strong id="gesture-control-state">OFF</strong>
+          </div>
+          <div class="status-card status-card-wide">
+            <span>Detected Gesture</span>
+            <strong id="gesture-name">No hand detected</strong>
+          </div>
+        </div>
+
+        <div class="button-grid">
+          <button id="toggle-brake">Toggle Brake Lights</button>
+          <button id="toggle-headlight">Toggle Headlights</button>
+          <button id="toggle-hologram">Hologram Mode</button>
+          <button id="toggle-explode">Explode View</button>
+          <button id="assemble-view">Assemble View</button>
+          <button id="toggle-showcase">Showcase Mode</button>
+          <button id="camera-reset">Reset View</button>
+          <button data-view="front">Front View</button>
+          <button data-view="side">Side View</button>
+          <button data-view="top">Top View</button>
+        </div>
+
+        <div class="log-panel">
+          <div class="log-title">System Log</div>
+          <div id="log-feed"></div>
+        </div>
+
+        <div class="log-panel gesture-panel">
+          <div class="log-title">Gesture Action</div>
+          <div class="gesture-action" id="gesture-action">Waiting for control activation</div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

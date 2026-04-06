@@ -1,0 +1,31 @@
+{
+  "name": "vehicle-3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "server": "node server.js",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/**/*.test.js",
+    "sync:assets": "node scripts/sync-assets.js",
+    "revert:base": "node scripts/revert-base.js",
+    "baseline:refresh": "node scripts/refresh-baseline.js",
+    "predev": "node scripts/sync-assets.js",
+    "prebuild": "node scripts/sync-assets.js"
+  },
+  "dependencies": {
+    "@mediapipe/camera_utils": "^0.3.1675466862",
+    "@mediapipe/hands": "^0.4.1675469240",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "three": "^0.177.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.19"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
